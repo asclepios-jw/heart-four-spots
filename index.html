@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>청진기를 한 곳에만 댄다면</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="top">
+  <header><h1>청진기를 한 곳에만 댄다면</h1><p id="say" aria-live="polite"></p></header>
+  <div id="hero">
+    <div id="chest"><svg viewBox="0 0 400 400" aria-hidden="true"><path d="M150 0C150 38 128 52 84 62C40 72 18 96 10 140L0 400H400L390 140C382 96 360 72 316 62C272 52 250 38 250 0Z" fill="#eebd9b"/><g fill="none" stroke="#c98d6b" stroke-linecap="round"><path d="M192 78C160 66 118 66 82 80M208 78C240 66 282 66 318 80" stroke-width="7"/><path d="M200 92V262" stroke-width="16" stroke="#dba482"/><g stroke-width="5" opacity=".55"><path d="M190 112C150 104 104 116 74 150M210 112C250 104 296 116 326 150"/><path d="M190 146C146 142 98 160 66 200M210 146C254 142 302 160 334 200"/><path d="M190 182C144 184 96 206 64 248M210 182C256 184 304 206 336 248"/><path d="M190 218C146 226 100 252 70 296M210 218C254 226 300 252 330 296"/><path d="M190 252C152 268 114 296 88 340M210 252C248 268 286 296 312 340"/></g></g><path d="M186 150C214 128 262 150 288 206C296 236 292 262 276 268C236 268 188 232 180 196C178 176 178 160 186 150Z" fill="#b8413f" opacity=".26"/></svg>
+      <button type="button" class="spot" data-l="0" style="left:38%;top:32.5%"><b>대동맥판</b></button><button type="button" class="spot" data-l="1" style="left:62%;top:32.5%"><b>폐동맥판</b></button><button type="button" class="spot" data-l="2" style="left:57%;top:56.5%"><b>삼첨판</b></button><button type="button" class="spot" data-l="3" style="left:76%;top:65%"><b>승모판</b></button></div>
+    <div id="res"><div id="who" role="group" aria-label="누가 듣나"><button type="button" data-w="ai">AI가 들으면</button><button type="button" data-w="ex">전문가의 기록</button></div><div id="dots" role="img"></div><p id="key"><i class="hit"></i>찾음 <i class="mis"></i>놓침</p><p id="note"></p></div>
+  </div>
+</div>
+<main>
+  <section id="listen"><h2>같은 사람을 네 자리에서 듣기</h2><div id="pp" role="group" aria-label="사람"></div><div id="strips"></div><p id="lt">8초씩입니다. 심잡음은 "쿵"과 "짝" 사이에 섞이는 "쉬" 소리입니다. 이어폰으로 들으면 잘 들립니다. 네 자리의 크기 차이는 녹음 그대로입니다.</p></section>
+  <section><h2>자리의 조합 열다섯 가지</h2><div class="scroll"><table><thead><tr><th>듣는 자리</th><th>AI가 놓침</th><th>95% 범위</th><th>전문가 기록</th></tr></thead><tbody id="tb"></tbody></table></div></section>
+</main>
+<section id="more"><div><h2>짐작과 결과</h2><ul id="guess"></ul></div><div><h2>얼마나 믿을 수 있나요</h2><p>브라질에서 심장 검진을 받은 아이와 청소년의 녹음입니다. 어른이나 다른 병에는 맞지 않을 수 있습니다. 네 자리를 모두 녹음한 585명만 견주었습니다.</p><p>AI는 이 분석을 위해 만든 작은 신경망입니다. 심잡음이 없는 사람 465명 가운데 90%를 "없음"으로 맞히는 기준에서, 있는 사람 120명 가운데 몇 명을 놓치는지 셌습니다. 시험받는 사람은 배울 때 쓰지 않았습니다.</p><p>AI는 전문가가 "안 들림"이라고 적은 자리에서도 심잡음 환자를 어느 정도 알아봅니다(AUC 0.76). 전문가가 놓친 작은 소리를 들은 것인지, 다른 단서를 쓴 것인지는 아직 모릅니다. 녹음한 해나 녹음의 길이 때문은 아니었습니다.</p><p>"전문가의 기록"은 심잡음이 있다고 판정한 사람에게 들린 자리를 표시한 것입니다. 이미 네 자리를 다 듣고 찾은 사람만 세었으므로, 전문가가 실제로 한 자리만 들었을 때의 성적은 이보다 나쁠 수 있습니다. 진단에 쓰는 도구가 아닙니다.</p></div></section>
+<footer><p>자료: Oliveira 외, <a href="https://physionet.org/content/circor-heart-sound/1.0.3/">The CirCor DigiScope Phonocardiogram Dataset</a> 1.0.3 (PhysioNet), <a href="https://opendatacommons.org/licenses/by/1-0/">ODC-BY 1.0</a>. 소리는 25~900Hz만 남기고 8초씩 잘라 크기를 맞추었습니다. 이 페이지는 자료를 만든 연구팀과 관계가 없습니다.</p></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
